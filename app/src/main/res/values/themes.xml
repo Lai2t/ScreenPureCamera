@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.ScreenPureCamera" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#090B0E</item>
+        <item name="android:navigationBarColor">#090B0E</item>
+    </style>
+</resources>
